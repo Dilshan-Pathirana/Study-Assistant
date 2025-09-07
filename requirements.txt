@@ -1,0 +1,13 @@
+langchain
+langchain-community
+faiss-cpu
+gradio
+pypdf
+python-pptx
+sentence-transformers
+beautifulsoup4
+requests
+transformers
+datasets
+peft
+torch
